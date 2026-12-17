@@ -1,0 +1,6 @@
+services:
+  web:
+    image: nginx:1.27-alpine   # cambiar a nginx:1.28-alpine para probar GitOps
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8084:80"
