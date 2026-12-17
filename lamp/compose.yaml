@@ -14,7 +14,7 @@ services:
       interval: 10s
       retries: 10
   web:
-    build: .
+    image: lamp-web:1.0
     restart: unless-stopped
     environment:
       DB_PASSWORD: ${DB_PASSWORD}
